@@ -81,7 +81,8 @@ form?.addEventListener('submit', async (event) => {
   if (typeof window.gtag === 'function') window.gtag('event', 'form_submit', { method: 'mailto' });
 });
 
-document.querySelector('#year').textContent = new Date().getFullYear();
+const yearElement = document.querySelector('#year');
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 const linkedinUrl = 'https://www.linkedin.com/in/jiwanjyoti-banerjee-57954213b/';
 document.querySelectorAll('a[href="https://www.linkedin.com"]').forEach((link) => { link.href = linkedinUrl; });

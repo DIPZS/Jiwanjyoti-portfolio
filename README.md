@@ -2,7 +2,7 @@
 
 Static, responsive portfolio site for deployment on Netlify, Vercel, GitHub Pages, or any standard web host.
 
-The main page is the global B2B growth and enterprise sales portfolio. `real-estate.html` is a separate Banerjee Real Estate property advisory page linked from the main navigation.
+The main page is the global B2B growth and enterprise sales portfolio. `it-services.html` is a separate technical services page covering AI implementation, full UI/UX, backend engineering, cloud DevOps, secure integrations, and quality engineering. `real-estate.html` is a separate Banerjee Real Estate property advisory page linked from the main navigation.
 
 ## Run locally
 
